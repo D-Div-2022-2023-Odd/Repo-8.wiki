@@ -43,4 +43,4 @@ Battery is used to power the small electronic devices and Also it has many indus
 ![WhatsApp Image 2022-12-29 at 5 35 34 PM](https://user-images.githubusercontent.com/120102228/209950452-33fb369d-288f-4cb3-96fb-7bf6309385f1.jpeg)
 
 
-The wheel are use foe movement of machine and it is made of up metal plate
+The wheel are use for movement of machine and it is made of up metal plate
