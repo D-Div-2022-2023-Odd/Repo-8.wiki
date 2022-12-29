@@ -23,23 +23,24 @@ Function :These are more efficient and cost efficient
 
 
 # 2.BATTERY 
-
-
- 
-
-
-
-
-
-
-
 ![WhatsApp Image 2022-12-29 at 5 28 40 PM](https://user-images.githubusercontent.com/120102228/209950001-1c9b344b-e17b-4657-bdb8-b1008993ea94.jpeg)
 
 
-Battery is used to power the small electronic devices and Also it has many industrial applications 
+Battery is used to power the small electronic devices and Also it has many industrial applications .
+
+
+
+
+
+# 3.WHEEL 
+### 
  
 
 
 
 
 
+![WhatsApp Image 2022-12-29 at 5 35 34 PM](https://user-images.githubusercontent.com/120102228/209950452-33fb369d-288f-4cb3-96fb-7bf6309385f1.jpeg)
+
+
+The wheel are use foe movement of machine and it is made of up metal plate
