@@ -1,7 +1,5 @@
-# PROBLEM DEFINITION:
-   Design a automatic seed sowing machine, which is able to sow the seed properly.
-  The machine should be easily portable and user friendly. The machine must not exceed the volume of 
-  2 cubic feet and should be able to sow the seed atleast 3rows in each movement and the budget should 
-  not RS:4500. Th# e machine should work for 4hours continuously. 
+
+![WhatsApp Image 2022-12-29 at 5 39 53 PM](https://user-images.githubusercontent.com/120158541/209949548-b7ad66bb-30da-4869-90d4-def111c459c5.jpeg)
+ 
 
                     
