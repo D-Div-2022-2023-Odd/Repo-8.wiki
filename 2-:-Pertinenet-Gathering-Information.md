@@ -111,4 +111,10 @@ These are used for making strong bonds which will not break easily and these are
 ![image](https://user-images.githubusercontent.com/120102228/209955162-82c64a7e-7b08-42f8-9ab1-659c5564849c.png)
 
 
+It consists  of plastic block holding a matrix of electrical sockets and is aslo called as protoboard and it is used to carry out experiments 
+the grid is made up of perfectly aligned spring clip holes that are 0.1 apart both in x y direction
+
+
+
+
 
