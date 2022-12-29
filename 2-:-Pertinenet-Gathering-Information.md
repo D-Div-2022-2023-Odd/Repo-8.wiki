@@ -44,3 +44,34 @@ Battery is used to power the small electronic devices and Also it has many indus
 
 
 The wheel are use for movement of machine and it is made of up metal plate
+
+
+
+
+
+# 4.SEED STORAGE TANK 
+![WhatsApp Image 2022-12-29 at 5 57 59 PM](https://user-images.githubusercontent.com/120102228/209951162-1f80b861-ec3e-4ffb-b84b-f54036b93691.jpeg)
+
+
+Storage device is one of the important devices of the system. And is designed according to weight sustained by the robot as well as the required capacity for planting. This component is stationary. To the bottom of this tank seed sowing disc is arranged. This disc serves the function of distribution of the seeds, as for each complete rotation of the rotating wheel, seeds fall from the tank. Also, number of seeds falling from tank is varied according to requirements. 
+
+
+
+
+
+# 5.GEAR
+![WhatsApp Image 2022-12-29 at 6 00 50 PM](https://user-images.githubusercontent.com/120102228/209951440-e778f3e0-f8c6-4790-b01c-c9216436a314.jpeg)
+
+
+
+Gear are important part of mechansim and we are using the gear with bucket teeths which is used foe controlling the speed of the device 
+
+
+
+
+# 6.CHAIN DRIVE 
+![WhatsApp Image 2022-12-29 at 6 06 36 PM](https://user-images.githubusercontent.com/120102228/209952082-85c0e8d6-1210-466e-a0d5-bcccbcf6e7cf.jpeg)
+
+
+The Chain is made up of rigid links which are strongly held together to maintain stablity and flexibility 
+
