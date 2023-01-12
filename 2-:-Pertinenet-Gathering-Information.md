@@ -41,18 +41,14 @@ Storage device is one of the important devices of the system. And is designed ac
 
 
 
-# 8:FUNNEL
-## 
+# 8:FUNNEL:
 ![WhatsApp Image 2022-12-29 at 6 08 28 PM](https://user-images.githubusercontent.com/120102228/209954366-25bd953b-63af-4edc-97ea-eb2ec10590b8.jpeg)
 
  This funnel is very important for carrying the seeds and to meter the seeds .to place the  seeds in furrows in an correct manner
 
 
 
-# 9.screw and nuts 
-## 
-![image](https://user-images.githubusercontent.com/120102228/209954761-01d650f9-937f-49c4-a37f-d4d1337afeac.png)
-
+# 9.screw and nuts: 
 These are used for making strong bonds which will not break easily and these are used to hold more objects and also for making joints 
 
 
