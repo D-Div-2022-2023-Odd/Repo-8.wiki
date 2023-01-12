@@ -42,8 +42,6 @@ Storage device is one of the important devices of the system. And is designed ac
 
 
 # 8:FUNNEL:
-![WhatsApp Image 2022-12-29 at 6 08 28 PM](https://user-images.githubusercontent.com/120102228/209954366-25bd953b-63af-4edc-97ea-eb2ec10590b8.jpeg)
-
  This funnel is very important for carrying the seeds and to meter the seeds .to place the  seeds in furrows in an correct manner
 
 
@@ -53,11 +51,7 @@ These are used for making strong bonds which will not break easily and these are
 
 
 
-# 10.BREADBOARD
-### 
-![image](https://user-images.githubusercontent.com/120102228/209955162-82c64a7e-7b08-42f8-9ab1-659c5564849c.png)
-
-
+# 10.BREADBOARD:
 It consists  of plastic block holding a matrix of electrical sockets and is aslo called as protoboard and it is used to carry out experiments 
 the grid is made up of perfectly aligned spring clip holes that are 0.1 apart both in x y direction 
 
