@@ -12,85 +12,36 @@
 
 
 
- # 1.DC MOTOR 
-## ![WhatsApp Image 2022-12-29 at 5 26 33 PM](https://user-images.githubusercontent.com/120102228/209947827-22d7e589-5e9d-44de-b0ee-316979fbe9c0.jpeg)
-
-
+ # 1.DC MOTOR:
 DC motor is an important part of seed sowing machine it works on  simple mechansim .Motor is used to for transportation of the seed sowing machine  with the help of  chain drive .these are used for stopping, starting and  reversing.
 
 Function :These are more efficient and cost efficient 
 
 
 
-# 2.BATTERY 
-![WhatsApp Image 2022-12-29 at 5 28 40 PM](https://user-images.githubusercontent.com/120102228/209950001-1c9b344b-e17b-4657-bdb8-b1008993ea94.jpeg)
-
-
+# 2.BATTERY
 Battery is used to power the small electronic devices and Also it has many industrial applications .
 
 
 
 
 
-# 3.WHEEL 
-### 
- 
 
-
-
-
-
-![WhatsApp Image 2022-12-29 at 5 35 34 PM](https://user-images.githubusercontent.com/120102228/209950452-33fb369d-288f-4cb3-96fb-7bf6309385f1.jpeg)
-
-
+# 3.WHEEL:
 The wheel are use for movement of machine and it is made of up metal plate
 
 
 
 
 
-# 4.SEED STORAGE TANK 
-![WhatsApp Image 2022-12-29 at 5 57 59 PM](https://user-images.githubusercontent.com/120102228/209951162-1f80b861-ec3e-4ffb-b84b-f54036b93691.jpeg)
-
-
+# 4.SEED STORAGE TANK:
 Storage device is one of the important devices of the system. And is designed according to weight sustained by the robot as well as the required capacity for planting. This component is stationary. To the bottom of this tank seed sowing disc is arranged. This disc serves the function of distribution of the seeds, as for each complete rotation of the rotating wheel, seeds fall from the tank. Also, number of seeds falling from tank is varied according to requirements. 
 
 
 
 
 
-# 5.GEAR
-![WhatsApp Image 2022-12-29 at 6 00 50 PM](https://user-images.githubusercontent.com/120102228/209951440-e778f3e0-f8c6-4790-b01c-c9216436a314.jpeg)
-
-
-
-Gear are important part of mechansim and we are using the gear with bucket teeths which is used foe controlling the speed of the device 
-
-
-
-
-# 6.CHAIN DRIVE 
-![WhatsApp Image 2022-12-29 at 6 06 36 PM](https://user-images.githubusercontent.com/120102228/209952082-85c0e8d6-1210-466e-a0d5-bcccbcf6e7cf.jpeg)
-
-
-The Chain is made up of rigid links which are strongly held together to maintain stablity and flexibility 
-
-
-
-
-# 7.SHAFT 
-
-![WhatsApp Image 2022-12-29 at 6 03 29 PM](https://user-images.githubusercontent.com/120102228/209953916-03c6b92e-360a-4f8d-a722-86de3db9c00d.jpeg)
- 
-
-THIS SYSTEM is very beneficial for the farmers because the wastage of seeds and more are avoided by  this system 
-
-
-
-
-
-
-# 8.FUNNEL
+# 8:FUNNEL
 ## 
 ![WhatsApp Image 2022-12-29 at 6 08 28 PM](https://user-images.githubusercontent.com/120102228/209954366-25bd953b-63af-4edc-97ea-eb2ec10590b8.jpeg)
 
