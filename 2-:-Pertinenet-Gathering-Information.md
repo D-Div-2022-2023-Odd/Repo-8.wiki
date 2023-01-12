@@ -58,9 +58,9 @@ the grid is made up of perfectly aligned spring clip holes that are 0.1 apart bo
 
 
 |Sl.no|Reference links|
-|-----|--------------| 
-|1|---|https://youtu.be/ccsgEXpEyBE|
-|2|---|https://youtu.be/ZO8QEG4x0wY| 
+|-----|---------------| 
+|1    ||https://youtu.be/ccsgEXpEyBE|
+|2    ||https://youtu.be/ZO8QEG4x0wY| 
   
 
 
