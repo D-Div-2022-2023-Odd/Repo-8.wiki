@@ -46,7 +46,7 @@ Storage device is one of the important devices of the system. And is designed ac
 
 
 
-# 9.screw and nuts: 
+# 9.SCREWS AND NUTS:
 These are used for making strong bonds which will not break easily and these are used to hold more objects and also for making joints 
 
 
