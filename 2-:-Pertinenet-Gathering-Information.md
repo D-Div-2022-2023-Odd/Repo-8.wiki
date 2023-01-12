@@ -1,10 +1,10 @@
 # INTRODUCTION:   
-## Agriculture of Dharwad needs an automatic seed sowing machine and agriculture is the backbone of india ..This machine will reduce the working of farmers and time consumption of farmers.
+## Agriculture of Dharwad needs an automatic seed sowing machine and agriculture is the backbone of india ..This machine will reduce the working of farmers and time consumption of farmers.The need for automatic seed sowing machine is really needed 
   
-## Aim:To reduce the time consumption and energy of the farmers by bringing the automatic seed sowing machine in action 
+
 
 # Need Statement : 
-### university of agriculture needs an automatic seed sowing machine to make the work of farmers easy by using modern technology 
+### university of agriculture needs an automatic seed sowing machine to make the work of farmers easy by using modern technology .It should be easy t operate and portable.The machine should work for 30 mins non stop and it has sow seed after equal intervals of distance and also it should have seed covering plate and should be in 4000 budget.
   
 
 # Working of automatic seed sowing machine 
@@ -59,7 +59,8 @@ the grid is made up of perfectly aligned spring clip holes that are 0.1 apart bo
 
 |Sl.no|Reference links|
 |-----|--------------| 
-|2|https://youtu.be/ccsgEXpEyBE |  
+|2|https://youtu.be/ccsgEXpEyBE | 
+|3|https://youtu.be/ZO8QEG4x0wY| 
   
 
 
